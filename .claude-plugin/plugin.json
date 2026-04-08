@@ -1,0 +1,8 @@
+{
+  "name": "buddy-card",
+  "description": "View any Claude Code user's /buddy companion as structured JSON — stats, rarity, species, and all traits.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Cody McCabe"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "buddy-tools",
+  "description": "Tools for working with Claude Code /buddy companions",
+  "owner": {
+    "name": "Cody McCabe"
+  },
+  "plugins": [
+    {
+      "name": "buddy-card",
+      "source": "./",
+      "description": "Load and display /buddy companion data as structured JSON"
+    }
+  ]
+}
